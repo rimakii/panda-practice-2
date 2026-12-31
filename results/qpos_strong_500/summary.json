@@ -1,0 +1,12 @@
+{
+  "name": "qpos_strong_500",
+  "change": "env_cfg.reward_config.scales.robot_target_qpos = 30.0",
+  "command": "python3 train.py --max_iters 500 --exp_name qpos_strong_500",
+  "mean_reward": 4538.19,
+  "sr": 0,
+  "episodes": 10,
+  "grasps": 0,
+  "minutes": 33.5,
+  "checkpoint": "model_499.pt",
+  "gpu": "Tesla T4, 15360 MiB"
+}

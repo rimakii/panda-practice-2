@@ -1,0 +1,12 @@
+{
+  "name": "baseline",
+  "change": "—",
+  "command": "python3 train.py --exp_name baseline",
+  "mean_reward": 694.93,
+  "sr": 0,
+  "episodes": 10,
+  "grasps": 0,
+  "minutes": 74.9,
+  "checkpoint": "model_1000.pt",
+  "gpu": "Tesla T4, 15360 MiB"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "box_target_strong_500",
+  "change": "env_cfg.reward_config.scales.box_target = 40.0",
+  "command": "python3 train.py --max_iters 500 --exp_name box_target_strong_500",
+  "mean_reward": 774.48,
+  "sr": 0,
+  "episodes": 10,
+  "grasps": 0,
+  "minutes": 38.0,
+  "checkpoint": "model_499.pt",
+  "gpu": "Tesla T4, 15360 MiB"
+}

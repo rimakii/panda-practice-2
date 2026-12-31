@@ -1,0 +1,12 @@
+{
+  "name": "max_iters_500",
+  "change": "—",
+  "command": "python3 train.py --max_iters 500 --exp_name max_iters_500",
+  "mean_reward": 688.15,
+  "sr": 0,
+  "episodes": 10,
+  "grasps": 0,
+  "minutes": 37.8,
+  "checkpoint": "model_499.pt",
+  "gpu": "Tesla T4, 15360 MiB"
+}

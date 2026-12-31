@@ -1,0 +1,12 @@
+{
+  "name": "floor_collision_x10_500",
+  "change": "env_cfg.reward_config.scales.no_floor_collision = 2.5",
+  "command": "python3 train.py --max_iters 500 --exp_name floor_collision_x10_500",
+  "mean_reward": 1583.48,
+  "sr": 8,
+  "episodes": 10,
+  "grasps": 10,
+  "minutes": 38.7,
+  "checkpoint": "model_499.pt",
+  "gpu": "Tesla T4, 15360 MiB"
+}
